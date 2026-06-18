@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>機器設置チェック＆エビデンス回収アプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    
+    <div id="start-screen" class="screen-view">
+        <header class="center-text">
+            <h1 id="start-title">--</h1>
+            <p id="start-subtitle" class="subtitle">--</p>
+        </header>
+        <div class="info-card">
+            <h3 id="start-notice-title">--</h3>
+            <ul id="start-notice-list">
+                </ul>
+        </div>
+        <button id="startBtn" class="primary-btn large-btn">--</button>
+    </div>
+
+    <div id="main-screen" class="screen-view hidden">
+        <header>
+            <h1 id="main-title">--</h1>
+            <p id="main-subtitle" class="subtitle">--</p>
+        </header>
+
+        <div class="progress-card">
+            <div class="progress-info">
+                <span id="progress-label">--</span>
+                <span id="progressText">0 / 0 完了</span>
+            </div>
+            <div class="progress-bar">
+                <div id="progressFill" class="progress-fill"></div>
+            </div>
+        </div>
+
+        <div id="checklist-container"></div>
+    </div>
+
+    <div id="complete-screen" class="screen-view hidden center-text">
+        <div id="complete-icon" class="success-icon">--</div>
+        <h1 id="complete-title">--</h1>
+        <p id="complete-subtitle" class="subtitle">--</p>
+        
+        <div class="info-card" style="text-align: left; background: #e8f5e9; border: 1px solid #a5d6a7;">
+            <p id="complete-next-title" style="color: #2e7d32; font-weight: bold; margin: 0 0 5px 0;">--</p>
+            <p id="complete-next-desc" style="margin: 0; font-size: 0.9rem; color: #1b5e20;">--</p>
+        </div>
+        
+        <button id="restartBtn" class="secondary-btn">--</button>
+    </div>
+
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

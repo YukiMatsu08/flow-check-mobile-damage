@@ -1,0 +1,256 @@
+:root {
+    --primary-color: #2196F3;
+    --success-color: #4CAF50;
+    --text-color: #333;
+    --bg-color: #f5f7fa;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+header {
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 1.4rem;
+    margin: 0 0 10px 0;
+    color: #111;
+}
+
+.subtitle {
+    color: #666;
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.center-text {
+    text-align: center;
+}
+
+/* 画面切り替え用の制御クラス */
+.hidden {
+    display: none !important;
+}
+
+/* 汎用カード＆インフォ */
+.info-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+.info-card h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.1rem;
+    color: #333;
+}
+.info-card ul {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 0.95rem;
+    color: #555;
+}
+.info-card li {
+    margin-bottom: 8px;
+}
+
+/* 進捗ヘッダー */
+.progress-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.progress-bar {
+    background: #e0e0e0;
+    border-radius: 10px;
+    height: 16px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    background: var(--success-color);
+    width: 0%;
+    height: 100%;
+    transition: width 0.3s ease;
+}
+
+/* 工程カード */
+.step-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    border-left: 5px solid #ccc;
+}
+
+.step-card.completed {
+    border-left-color: var(--success-color);
+    background: #fafafa;
+}
+
+.step-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.check-box {
+    width: 22px;
+    height: 22px;
+    margin-top: 3px;
+    cursor: pointer;
+}
+
+.step-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #111;
+}
+
+.completed .step-title {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.step-desc {
+    font-size: 0.95rem;
+    color: #555;
+    margin: 8px 0 0 34px;
+    white-space: pre-wrap;
+}
+
+/* 最終撮影エリアのスタイル */
+.evidence-card {
+    background: #e3f2fd;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border: 2px dashed var(--primary-color);
+}
+
+.evidence-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #0d47a1;
+    margin: 0 0 10px 0;
+}
+
+.evidence-desc {
+    font-size: 0.9rem;
+    color: #1565c0;
+    margin: 0 0 15px 0;
+}
+
+/* 画像見切れる対策を含む画像スタイル */
+.image-area img, .preview-container .attached-img {
+    width: 100% !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    border-radius: 6px;
+    border: 1px solid #90caf9;
+    background: #f0f4f8;
+    margin-top: 10px;
+}
+
+.image-label {
+    font-size: 0.85rem;
+    display: block;
+}
+
+/* ボタン関連スタリイング */
+.primary-btn {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+.primary-btn:hover { background: #1976D2; }
+
+.camera-btn {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    width: 100%;
+    justify-content: center;
+    transition: background 0.2s;
+}
+.camera-btn:hover { background: #1976D2; }
+
+.large-btn {
+    width: 100%;
+    padding: 16px;
+    font-size: 1.1rem;
+}
+
+.secondary-btn {
+    background: #78909C;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+.secondary-btn:hover { background: #546E7A; }
+
+.submit-btn {
+    background: var(--success-color);
+    color: white;
+    border: none;
+    padding: 14px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.submit-btn:hover { background: #43a047; }
+
+/* 終了画面装飾 */
+.success-icon {
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
